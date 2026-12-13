@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Our Love Playlist</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <h1>🎵 Our Love Playlist 🎵</h1>
+
+    <div class="big">🎧</div>
+
+    <div class="card rv">
+      🎶 Welcome to our special playlist!
+      <br><br>
+      But wait... instead of listening to my voice,
+      why don't you just call me? 😂
+    </div>
+
+    <div class="card rv" style="text-align:center">
+      🎙️ <b>A very special voice note for you</b>
+      <br><br>
+      <p>Click below to unlock my beautiful singing voice. 🤭</p>
+
+      <button class="btn" id="voiceBtn" type="button">
+        ▶ Play My Voice Note
+      </button>
+
+      <div id="voiceMessage" style="display:none; margin-top:20px;">
+        <h3>😂 Surpriseee!</h3>
+        <p>
+          Agar meri awaaz sunni hai toh call karlo na! 🫡
+          <br><br>
+          Waha gaana ga denge tumhare liye...
+        </p>
+      </div>
+    </div>
+
+    <div class="nav">
+      <a class="btn alt nav-link" href="page11.html">⬅ Previous</a>
+      <a class="btn nav-link" href="page13.html">Next ➡</a>
+      <small>Page 12/20</small>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("voiceBtn").addEventListener("click", function () {
+      document.getElementById("voiceMessage").style.display = "block";
+      this.innerHTML = "❤️ Voice Note Unlocked!";
+      this.disabled = true;
+    });
+  </script>
+
+  <script src="assets/main.js"></script>
+</body>
+</html>
